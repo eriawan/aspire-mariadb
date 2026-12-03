@@ -22,10 +22,8 @@
 			<PrivateAssets>all</PrivateAssets>
 			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
 		</PackageReference>
+		<PackageReference Include="Hex1b" />
 		<PackageReference Include="Humanizer.Core" />
-		<PackageReference Include="Json.More.Net" />
-		<PackageReference Include="JsonPatch.Net" />
-		<PackageReference Include="JsonPointer.Net" />
 		<PackageReference Include="MessagePack" />
 		<PackageReference Include="MessagePack.Annotations" />
 		<PackageReference Include="Microsoft.Extensions.Caching.Abstractions" />
@@ -64,6 +62,9 @@
 		<PackageReference Include="Newtonsoft.Json" />
 		<PackageReference Include="OpenTelemetry" />
 		<PackageReference Include="OpenTelemetry.Api" />
+		<PackageReference Include="OpenTelemetry.Api.ProviderBuilderExtensions" />
+		<PackageReference Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" />
+		<PackageReference Include="OpenTelemetry.Extensions.Hosting" />
 		<PackageReference Include="Polly.Core" />
 		<PackageReference Include="Semver" />
 		<PackageReference Include="StreamJsonRpc" />
