@@ -1,5 +1,4 @@
-# Aspire support for MariaDb focusing on .NET 10.0 and later
-
+# Aspire support for MariaDb for .NET 10.0 and later
 ---
 
 This is .NET Aspire support for MariaDb database.
