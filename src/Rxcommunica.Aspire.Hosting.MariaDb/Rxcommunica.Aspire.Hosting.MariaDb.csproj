@@ -10,7 +10,7 @@
     <RepositoryType>git</RepositoryType>
     <PackageTags>aspire;mariadb</PackageTags>
     <Description>An Aspire Hosting support for MariaDb.</Description>
-    <Version>1.0.101-devalpha102</Version>
+    <Version>$(RxAspireMajorMinorVersion).0</Version>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
   </PropertyGroup>
 
