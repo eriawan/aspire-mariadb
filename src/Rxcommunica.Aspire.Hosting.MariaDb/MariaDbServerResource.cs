@@ -5,12 +5,15 @@ namespace Rxcommunica.Aspire.Hosting.ApplicationModel;
 
 
 /// <summary>
-/// A resource that represents a MariaDb container.
+/// A resource that represents a MariaDB container.
 /// </summary>
-/// <remarks>This class is specific for MariaDb, not to be used for MySql.</remarks>
+/// <remarks>This class is specific for MariaDb, not to be used for MariaDB.</remarks>
 [AspireExport(ExposeProperties = true)]
 public class MariaDbServerResource : ContainerResource, IResourceWithConnectionString
 {
+    /// <inheritdoc/>
+    public override string ResourceTypeDisplayName => "MariaDB Server";
+
     internal static string PrimaryEndpointName => "tcp";
     private const string DefaultUserName = "root";
 
@@ -46,7 +49,7 @@ public class MariaDbServerResource : ContainerResource, IResourceWithConnectionS
     public EndpointReferenceExpression Port => PrimaryEndpoint.Property(EndpointProperty.Port);
 
     /// <summary>
-    /// Gets the parameter that contains the MariaDB server password.
+    /// Gets or sets the parameter that contains the MariaDB server password.
     /// </summary>
     public ParameterResource PasswordParameter { get; set; }
 
@@ -60,7 +63,7 @@ public class MariaDbServerResource : ContainerResource, IResourceWithConnectionS
     private static ReferenceExpression UserNameReference => ReferenceExpression.Create($"{DefaultUserName}");
 
     /// <summary>
-    /// Gets the connection URI expression for the MySQL server.
+    /// Gets the connection URI expression for the MariaDB server.
     /// </summary>
     /// <remarks>
     /// Format: <c>mysql://{user}:{password}@{host}:{port}</c>.
@@ -99,7 +102,7 @@ public class MariaDbServerResource : ContainerResource, IResourceWithConnectionS
     }
 
     /// <summary>
-    /// Gets the JDBC connection string for the MySQL server.
+    /// Gets the JDBC connection string for the MariaDB server.
     /// </summary>
     /// <remarks>
     /// <para>Format: <c>jdbc:mysql://{host}:{port}</c>.</para>

@@ -126,7 +126,7 @@ public static class MariaDbBuilderExtensions
     /// </para>
     /// <para>
     /// Note that calling <see cref="AddDatabase(IResourceBuilder{MariaDbServerResource}, string, string?)"/>
-    /// will result in the database being created on the MySQL server when the server becomes ready.
+    /// will result in the database being created on the MariaDb server when the server becomes ready.
     /// The database creation happens automatically as part of the resource lifecycle.
     /// </para>
     /// </remarks>

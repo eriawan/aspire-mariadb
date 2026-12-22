@@ -1,6 +1,7 @@
 ﻿using Aspire.Hosting;
 using Aspire.Hosting.ApplicationModel;
 using Microsoft.Extensions.DependencyInjection;
+using Rxcommunica.Aspire.Hosting.MariaDb;
 
 namespace Rxcommunica.Aspire.Hosting.MariaDbUbi
 {

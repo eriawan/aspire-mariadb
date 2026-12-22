@@ -82,7 +82,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Rxcommunica.Aspire.Hosting\Rxcommunica.Aspire.Hosting.csproj" />
+    <ProjectReference Include="..\Rxcommunica.Aspire.Hosting.MariaDbBase\Rxcommunica.Aspire.Hosting.MariaDbBase.csproj" />
   </ItemGroup>
 
   <ItemGroup>
